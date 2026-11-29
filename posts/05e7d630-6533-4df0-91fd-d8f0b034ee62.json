@@ -29,27 +29,7 @@
   },
   "timezone": "Europe/Paris",
   "status": "published",
-  "media": [
-    {
-      "path": "media/05e7d630-6533-4df0-91fd-d8f0b034ee62/mwzbgoyu-RISKY-TALK_RT2_paye-par-nos-impots_v3.mp4",
-      "ref": "media",
-      "type": "video",
-      "poster": "media/05e7d630-6533-4df0-91fd-d8f0b034ee62/mwzbgoyu-RISKY-TALK_RT2_paye-par-nos-impots_v3.mp4-apercu.jpg",
-      "mime": "video/mp4",
-      "size": 415206490,
-      "width": 1080,
-      "height": 1920,
-      "duration": 69,
-      "asset": {
-        "id": 801605032,
-        "url": "https://github.com/AliceRenier/cadence/releases/download/visuels/05e7d630-6533-4df0-91fd-d8f0b034ee62-mwzbgoyu-RISKY-TALK_RT2_paye-par-nos-impots_v3.mp4"
-      },
-      "copy1080": {
-        "id": 803763991,
-        "url": "https://github.com/AliceRenier/cadence/releases/download/visuels/05e7d630-6533-4df0-91fd-d8f0b034ee62-mwzbgoyu-RISKY-TALK_RT2_paye-par-nos-impots_v3.mp4-1080p.mp4"
-      }
-    }
-  ],
+  "media": [],
   "updatedAt": "2026-11-27T18:33:30.693Z",
   "mentionCheck": {
     "key": "[[\"Daphné Vendamme\",\"https://www.linkedin.com/in/daphn%C3%A9-vendamme-2bb52428a/\"],[\"Marius Saillot\",\"https://www.linkedin.com/in/marius-saillot-07aa34328/\"],[\"Paul Beglin\",\"https://www.linkedin.com/in/paulbeglin/\"]]",
@@ -100,5 +80,9 @@
     "Paul Beglin"
   ],
   "manual": [],
-  "publishedAt": "2026-11-28T08:08:29.590Z"
+  "publishedAt": "2026-11-28T08:08:29.590Z",
+  "mediaRemoved": {
+    "at": "2026-11-29T08:10:34.404Z",
+    "count": 1
+  }
 }
