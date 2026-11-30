@@ -1,16 +1,7 @@
 {
-  "updatedAt": "2026-11-29T14:29:56.979Z",
+  "updatedAt": "2026-11-30T17:21:21.019Z",
   "countryCode": "FR",
   "tracks": [
-    {
-      "id": "7234215160234854402",
-      "name": "Vacuum cleaner, vacuum, sucking sound, buzz(1434918)",
-      "artist": "Yoh",
-      "durationSec": 10,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2774/ogE5tnlDZQtbzhxKGgCRnMlZICekKMngSnGBeB",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/6f1d633a37154805b5539dbb41c5a733.jpeg",
-      "rank": 1
-    },
     {
       "id": "6975160296247658498",
       "name": "174. Vem atender ao Seu chamado",
@@ -18,6 +9,15 @@
       "durationSec": 212,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/okB8CfaQhFaNRDngQqEDvEfCYDSQgwcMBQE9HZ",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/ok8zIauH8Gv5CAlSIOCfIJe6AAW6DUFukeMgAQ.jpeg",
+      "rank": 1
+    },
+    {
+      "id": "7234215160234854402",
+      "name": "Vacuum cleaner, vacuum, sucking sound, buzz(1434918)",
+      "artist": "Yoh",
+      "durationSec": 10,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2774/ogE5tnlDZQtbzhxKGgCRnMlZICekKMngSnGBeB",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/6f1d633a37154805b5539dbb41c5a733.jpeg",
       "rank": 2
     },
     {
@@ -48,13 +48,22 @@
       "rank": 5
     },
     {
+      "id": "7433355538736662545",
+      "name": "至少我还能承受",
+      "artist": "曹智",
+      "durationSec": 60,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tiktok-obj/0135cf67a670da308238dcd4aef8d359.mp4",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/owmoov2wACAsAZMpgIFodfQDqf2gQanEBtBDsI.jpeg",
+      "rank": 6
+    },
+    {
       "id": "7410158777838684176",
       "name": "Empty Chair Blues",
       "artist": "Room2Breathe",
       "durationSec": 155,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oUuDBUrQXMCwTEAPeQBbTfQ8BgE3QBDhpIEZwF",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oA2HAGAIeALhDfZeaADmmgSBECz9pFgjIIACAg.jpeg",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "7247200631278569474",
@@ -63,34 +72,7 @@
       "durationSec": 162,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2774/oYgfOzDfnMGubT4rCm8QQcZbmBbGkCBIDNgVtk",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/21ebc5fa64514d34b1af12efb1dcd385.jpeg",
-      "rank": 7
-    },
-    {
-      "id": "7433355538736662545",
-      "name": "至少我还能承受",
-      "artist": "曹智",
-      "durationSec": 60,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tiktok-obj/0135cf67a670da308238dcd4aef8d359.mp4",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/owmoov2wACAsAZMpgIFodfQDqf2gQanEBtBDsI.jpeg",
       "rank": 8
-    },
-    {
-      "id": "6817156805655791618",
-      "name": "Chillin, the sound of chillin summer",
-      "artist": "Icy Light",
-      "durationSec": 129,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2774/08163b401b8f4ac39f3c9fda414e28f8",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d.jpeg",
-      "rank": 9
-    },
-    {
-      "id": "7433410378229336081",
-      "name": "Towards the Unknown",
-      "artist": "Mirellavieira",
-      "durationSec": 55,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/okxe6FnDEMIIgSKjMofcPBoCZsrynDQrBQ9yB4",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/o0iAEQ2fM96EPatZszznNAif5AWBYDgBCU3lMB.jpeg",
-      "rank": 10
     },
     {
       "id": "7591536296716552193",
@@ -99,7 +81,7 @@
       "durationSec": 26,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oYIaMNAUsj2rBXB0XiN4fPEJlczBZiDwo2UjA2",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oArBYAiUpqBAsIw9dQAyimaAf8oAB0EWjQEMA0.jpeg",
-      "rank": 11
+      "rank": 9
     },
     {
       "id": "7404156270901020689",
@@ -108,7 +90,7 @@
       "durationSec": 99,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/owsbNDYhJgGOAqEFQxmGCLbB6gLkzg2ICGfeeI",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/ogitQULyAugteUQeDAGFQ4vrz9NAXCNaAlI3e2.jpeg",
-      "rank": 12
+      "rank": 10
     },
     {
       "id": "7645404343152363536",
@@ -117,7 +99,7 @@
       "durationSec": 60,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tiktok-obj/927cbc569dee38da52d24aac201db8d3.mp4",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/osgDBf5xWitoEG88nA1wiAyZEWsPBAn4AAPAiy.jpeg",
-      "rank": 13
+      "rank": 11
     },
     {
       "id": "6867622442538371073",
@@ -126,7 +108,7 @@
       "durationSec": 125,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oMYUP2HMAE3iIIs32CBPg3ZiiDaPLQAIBIzQg",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/ogA9NxO4BECzYm5uBMiAoSsZQAfWzAAEiawCWU.jpeg",
-      "rank": 14
+      "rank": 12
     },
     {
       "id": "7632510981549557777",
@@ -135,7 +117,16 @@
       "durationSec": 193,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ogaDnvF7LIDBP0QCAq8gfdEfpsMRZQJBQFBCIB",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oQIAYpqtKBCAwgZakcICHFEBBQDeE7ALXfu5PQ.jpeg",
-      "rank": 15
+      "rank": 13
+    },
+    {
+      "id": "6817156805655791618",
+      "name": "Chillin, the sound of chillin summer",
+      "artist": "Icy Light",
+      "durationSec": 129,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2774/08163b401b8f4ac39f3c9fda414e28f8",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d.jpeg",
+      "rank": 14
     },
     {
       "id": "7421090393491802113",
@@ -144,6 +135,15 @@
       "durationSec": 30,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oYzCIFD5PD7fvefTjNAOEbg9HWIGMHpaDQAHEA",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/osgAtioTmBA7Aaf5CBB7DkWfiAEEQEvZntCC9Z.jpeg",
+      "rank": 15
+    },
+    {
+      "id": "7433410378229336081",
+      "name": "Towards the Unknown",
+      "artist": "Mirellavieira",
+      "durationSec": 55,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/okxe6FnDEMIIgSKjMofcPBoCZsrynDQrBQ9yB4",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/o0iAEQ2fM96EPatZszznNAif5AWBYDgBCU3lMB.jpeg",
       "rank": 16
     },
     {
@@ -210,30 +210,30 @@
       "rank": 23
     },
     {
-      "id": "7181527947700865026",
-      "name": "Restart (Lofi)",
+      "id": "7220440373749876737",
+      "name": "Empty Arms Mot (Lofi)",
       "artist": "Muspace Lofi",
-      "durationSec": 122,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oUneTTbag3XeH8HGv47CEYgEDUoDzQkAzP9i2f",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/fe2a015b0e984eff9042702b858c8511.jpeg",
+      "durationSec": 59,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ocAPYHbQHDlAxf4AQfKI3jI2yfemF2N0QgGSac",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/bfc773aee8f14c7d99673ccc2cd42bcb.jpeg",
       "rank": 24
     },
     {
-      "id": "7168570548438435842",
-      "name": "Presents from Santa Claus",
+      "id": "7168570536225441794",
+      "name": "Blessing Card",
       "artist": "Muspace Lofi",
       "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oI2GVh2zAaBCU1hft0GzDQEDIT7LveUUe7rB3g",
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/o42DjfTGhUBIAPehe7N2dBOEz0L6GzgUDQrxC0",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/e8700eb05a3d4150a6d03b11c1611b8d.jpeg",
       "rank": 25
     },
     {
-      "id": "7564113279418894337",
-      "name": "G.T.A. – Grand Trance Audio (San AndDreams)",
-      "artist": "Tahara (Br)",
-      "durationSec": 15,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oYEADeH7IEKQOOZDSIRG5DMCeMbvgLifAEDFvz",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oop5xjAefFEFlEDIADzRWTCyIEDgFaA0YSAEre.jpeg",
+      "id": "7168570548426016770",
+      "name": "Presents from Santa Claus",
+      "artist": "Muspace Lofi",
+      "durationSec": 114,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/owa9GDRNrAnFASE5h1nGCutv4g8fzesD5OeMbD",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/e8700eb05a3d4150a6d03b11c1611b8d.jpeg",
       "rank": 26
     },
     {
@@ -255,13 +255,22 @@
       "rank": 28
     },
     {
-      "id": "7159253981607233538",
-      "name": "Final Minutes",
+      "id": "7142916558816282626",
+      "name": "Floating",
       "artist": "Muspace Lofi",
-      "durationSec": 121,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oUPEIo7kOzBiwXDTtWfOAsxQxBzwyAcrUytWah",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/02a88827e8034f6c840fdf8e40fba8fc.jpeg",
+      "durationSec": 97,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oMrQgY2tAEFhDGf7zW8BbTMCgFqFUQGfKexHgU",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oE2reF1tEEDEgk1wNUfkaAUCZAoSpDQABAgRBY.jpeg",
       "rank": 29
+    },
+    {
+      "id": "7181527947700865026",
+      "name": "Restart (Lofi)",
+      "artist": "Muspace Lofi",
+      "durationSec": 122,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oUneTTbag3XeH8HGv47CEYgEDUoDzQkAzP9i2f",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/fe2a015b0e984eff9042702b858c8511.jpeg",
+      "rank": 30
     },
     {
       "id": "7165947200915113986",
@@ -270,34 +279,7 @@
       "durationSec": 139,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oELl63goDdnCcQkeotBzLjG0TIABZDglQfk2bm",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/1fc71270552d462aa03545732550e24d.jpeg",
-      "rank": 30
-    },
-    {
-      "id": "7168570549797390338",
-      "name": "Shake the Bell",
-      "artist": "Muspace Lofi",
-      "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/948b1d7440fd4395896eafb998312b43",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/e8700eb05a3d4150a6d03b11c1611b8d.jpeg",
       "rank": 31
-    },
-    {
-      "id": "7168570536225441794",
-      "name": "Blessing Card",
-      "artist": "Muspace Lofi",
-      "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/o42DjfTGhUBIAPehe7N2dBOEz0L6GzgUDQrxC0",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/e8700eb05a3d4150a6d03b11c1611b8d.jpeg",
-      "rank": 32
-    },
-    {
-      "id": "7220440373749876737",
-      "name": "Empty Arms Mot (Lofi)",
-      "artist": "Muspace Lofi",
-      "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ocAPYHbQHDlAxf4AQfKI3jI2yfemF2N0QgGSac",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/bfc773aee8f14c7d99673ccc2cd42bcb.jpeg",
-      "rank": 33
     },
     {
       "id": "7140545234248681473",
@@ -306,79 +288,7 @@
       "durationSec": 58,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ocbIeNz7G1n1rWyDXueqeQksDSDZYACArnggAE",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/7974e67170ef4079b80fc64597ad5e35.jpeg",
-      "rank": 34
-    },
-    {
-      "id": "7142916558816282626",
-      "name": "Floating",
-      "artist": "Muspace Lofi",
-      "durationSec": 97,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oMrQgY2tAEFhDGf7zW8BbTMCgFqFUQGfKexHgU",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oE2reF1tEEDEgk1wNUfkaAUCZAoSpDQABAgRBY.jpeg",
-      "rank": 35
-    },
-    {
-      "id": "7161816007613368321",
-      "name": "Free Falling",
-      "artist": "Muspace",
-      "durationSec": 102,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ogs9fnYmoCQgKkgDFBuDtD1GwQLZgReMjHB2yb",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/4ad4470d38a341aab3fa9772d44108cf.jpeg",
-      "rank": 36
-    },
-    {
-      "id": "7221171716369647617",
-      "name": "Polar Winds (Lofi)",
-      "artist": "Muspace Lofi",
-      "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ogCoBDJkQDEgDZUYB0tbBegNBneP9sQRKqEw9g",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/877c05fcd5644642b2ccf5334a7f8bd2.jpeg",
-      "rank": 37
-    },
-    {
-      "id": "7169996006484871170",
-      "name": "Show Me Now",
-      "artist": "Muspace Lofi",
-      "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/387a421064744dce8f85e85ff8230352",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/a3f3826b171545e49445abdfb65144ef.jpeg",
-      "rank": 38
-    },
-    {
-      "id": "7177809413976918017",
-      "name": "Lucky Thing (Lofi)",
-      "artist": "Muspace Lofi",
-      "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oAQcogBnZr5nCinjf8eKbzKH24kD1DDgQMKjBb",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/a6841da9536c464ba7dcba4c4fe35a54.jpeg",
-      "rank": 39
-    },
-    {
-      "id": "7220826747104004097",
-      "name": "Drunk in Your Arms (Lofi)",
-      "artist": "Muspace Lofi",
-      "durationSec": 101,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oQmrTIWDMeZRgYFQfB8kCC5ngCQPGBjzbYND0G",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/2581cfd9647a4488b645209ecd398850.jpeg",
-      "rank": 40
-    },
-    {
-      "id": "7165947207881852930",
-      "name": "Dreams of Children",
-      "artist": "Muspace",
-      "durationSec": 97,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/o4BTjjepbCBqgznqDS0y0Aog3eZ9ociFnQDQBI",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/1fc71270552d462aa03545732550e24d.jpeg",
-      "rank": 41
-    },
-    {
-      "id": "7144133684730284034",
-      "name": "Dinner Table",
-      "artist": "Muspace Lofi",
-      "durationSec": 97,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/4d6175aa0c36455da222b19ba7700f2f",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/3355ce6e966c437fb0bb5268405fea04.jpeg",
-      "rank": 42
+      "rank": 32
     },
     {
       "id": "7194130825158330370",
@@ -387,6 +297,96 @@
       "durationSec": 59,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/eeac9d4441fe40418ecbb5e2880d91b6",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/e8767a6607cb416c96b692fec23e5abb.jpeg",
+      "rank": 33
+    },
+    {
+      "id": "7168570549785626626",
+      "name": "Shake the Bell",
+      "artist": "Muspace Lofi",
+      "durationSec": 111,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/o4GeJDc2Ub9DChTGIeD7WDEMQzfwFgNL0AUzrh",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/e8700eb05a3d4150a6d03b11c1611b8d.jpeg",
+      "rank": 34
+    },
+    {
+      "id": "7663361356051269642",
+      "name": "Midnight Loop",
+      "artist": "Paper Airplane",
+      "durationSec": 159,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/ies-music/1c96dd852ab02836fefb12817934ef9d.wav",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oEZAbXA4iQ7BmtzlBI6kaauiEADr1wZCvTEAW.jpeg",
+      "rank": 35
+    },
+    {
+      "id": "7194130826051880961",
+      "name": "Tell Me Where to Go (Lofi)",
+      "artist": "Muspace Lofi",
+      "durationSec": 59,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/owPx6QzqIAAhBDIZtBBwUk0fB1WjyDkQUGvsoq",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/e8767a6607cb416c96b692fec23e5abb.jpeg",
+      "rank": 36
+    },
+    {
+      "id": "7144133684730284034",
+      "name": "Dinner Table",
+      "artist": "Muspace Lofi",
+      "durationSec": 97,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/4d6175aa0c36455da222b19ba7700f2f",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/3355ce6e966c437fb0bb5268405fea04.jpeg",
+      "rank": 37
+    },
+    {
+      "id": "7220826747104004097",
+      "name": "Drunk in Your Arms (Lofi)",
+      "artist": "Muspace Lofi",
+      "durationSec": 101,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oQmrTIWDMeZRgYFQfB8kCC5ngCQPGBjzbYND0G",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/2581cfd9647a4488b645209ecd398850.jpeg",
+      "rank": 38
+    },
+    {
+      "id": "7169996006484871170",
+      "name": "Show Me Now",
+      "artist": "Muspace Lofi",
+      "durationSec": 59,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/387a421064744dce8f85e85ff8230352",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/a3f3826b171545e49445abdfb65144ef.jpeg",
+      "rank": 39
+    },
+    {
+      "id": "7221171716369647617",
+      "name": "Polar Winds (Lofi)",
+      "artist": "Muspace Lofi",
+      "durationSec": 59,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ogCoBDJkQDEgDZUYB0tbBegNBneP9sQRKqEw9g",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/877c05fcd5644642b2ccf5334a7f8bd2.jpeg",
+      "rank": 40
+    },
+    {
+      "id": "7161816007613368321",
+      "name": "Free Falling",
+      "artist": "Muspace",
+      "durationSec": 102,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ogs9fnYmoCQgKkgDFBuDtD1GwQLZgReMjHB2yb",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/4ad4470d38a341aab3fa9772d44108cf.jpeg",
+      "rank": 41
+    },
+    {
+      "id": "7221171486114514945",
+      "name": "Missing My Home (Lofi)",
+      "artist": "Muspace Lofi",
+      "durationSec": 106,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oAXVIlBkBgQMGUZ4DDFCbQ4C2aKnNeUAsQ7weD",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/ee93f79b76734105a0d14e7a5162844b.jpeg",
+      "rank": 42
+    },
+    {
+      "id": "7177809413976918017",
+      "name": "Lucky Thing (Lofi)",
+      "artist": "Muspace Lofi",
+      "durationSec": 59,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oAQcogBnZr5nCinjf8eKbzKH24kD1DDgQMKjBb",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/a6841da9536c464ba7dcba4c4fe35a54.jpeg",
       "rank": 43
     },
     {
@@ -399,76 +399,31 @@
       "rank": 44
     },
     {
-      "id": "7194130826051880961",
-      "name": "Tell Me Where to Go (Lofi)",
-      "artist": "Muspace Lofi",
-      "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/owPx6QzqIAAhBDIZtBBwUk0fB1WjyDkQUGvsoq",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/e8767a6607cb416c96b692fec23e5abb.jpeg",
-      "rank": 45
-    },
-    {
       "id": "7169995999530731522",
       "name": "Stay with Me",
       "artist": "Muspace Lofi",
       "durationSec": 127,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/okRMQUnNIeEfUsCAfQDg57GDDZdQbzoAH092Ab",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/a3f3826b171545e49445abdfb65144ef.jpeg",
+      "rank": 45
+    },
+    {
+      "id": "7165947207881852930",
+      "name": "Dreams of Children",
+      "artist": "Muspace",
+      "durationSec": 97,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/o4BTjjepbCBqgznqDS0y0Aog3eZ9ociFnQDQBI",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/1fc71270552d462aa03545732550e24d.jpeg",
       "rank": 46
     },
     {
-      "id": "7221171486114514945",
-      "name": "Missing My Home (Lofi)",
+      "id": "7159253981607233538",
+      "name": "Final Minutes",
       "artist": "Muspace Lofi",
-      "durationSec": 106,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oAXVIlBkBgQMGUZ4DDFCbQ4C2aKnNeUAsQ7weD",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/ee93f79b76734105a0d14e7a5162844b.jpeg",
+      "durationSec": 121,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oUPEIo7kOzBiwXDTtWfOAsxQxBzwyAcrUytWah",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/02a88827e8034f6c840fdf8e40fba8fc.jpeg",
       "rank": 47
-    },
-    {
-      "id": "7663361356051269642",
-      "name": "Midnight Loop",
-      "artist": "Paper Airplane",
-      "durationSec": 159,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/ies-music/1c96dd852ab02836fefb12817934ef9d.wav",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oEZAbXA4iQ7BmtzlBI6kaauiEADr1wZCvTEAW.jpeg",
-      "rank": 48
-    },
-    {
-      "id": "7173742929482909697",
-      "name": "Something to Forget (Lofi)",
-      "artist": "Muspace Lofi",
-      "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oAhXvBsBIABt9UCOQx0wCVYtoAf3UOxzxMdo4L",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/17a263a86ac7417aa9cdbce986afa398.jpeg",
-      "rank": 49
-    },
-    {
-      "id": "7181527948632164354",
-      "name": "Cotton Candy (Lofi)",
-      "artist": "Muspace Lofi",
-      "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/bb8ad31687f74e6a981ed42d2c6fafd8",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/fe2a015b0e984eff9042702b858c8511.jpeg",
-      "rank": 50
-    },
-    {
-      "id": "7143277065788196866",
-      "name": "Maybe You",
-      "artist": "Muspace Lofi",
-      "durationSec": 21,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ocZD2bEskgFZn7fYUvSDCPBQQBbeQx5JkIG25p",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/44b812c33bef46c0a63fa540b9e930d6.jpeg",
-      "rank": 51
-    },
-    {
-      "id": "7696187338997581876",
-      "name": "Is It Over Now?",
-      "artist": "Elderbrook",
-      "durationSec": 60,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tiktok-obj/41344f2e15ba267c853712530b8f09b2.mp4",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/o40LuQgfdEAoyAiqCEA1IbIhfdtGVBBQ4DpZ0F.jpeg",
-      "rank": 52
     },
     {
       "id": "7086562622027384834",
@@ -477,70 +432,43 @@
       "durationSec": 59,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/3e7d776bf8a94d2e838173c13a56712c",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/677c43e1741841baa7b4acd85931bac7.jpeg",
-      "rank": 53
+      "rank": 48
     },
     {
-      "id": "7609016454654708502",
-      "name": "LET ME BE",
-      "artist": "The Second Voice",
-      "durationSec": 60,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tiktok-obj/music/daa0a72003cd234cdd8a096dcdf7219a.mp3",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/o4fJo12CBABEA6g5z1DrQpIutIAFEAZeAFItF3.jpeg",
-      "rank": 54
+      "id": "7181527948627806210",
+      "name": "Cotton Candy (Lofi)",
+      "artist": "Muspace Lofi",
+      "durationSec": 122,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/o4GpOBw1NBIbMNmoQzsxtqAK5hAofBxRWPDUhI",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/fe2a015b0e984eff9042702b858c8511.jpeg",
+      "rank": 49
     },
     {
-      "id": "6618871733141113604",
-      "name": "Sunrise",
-      "artist": "BCD Studio",
-      "durationSec": 31,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/iesmusic-sg-local/v1/m/f1690000b90a20375397",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oMITdQbQErefFF4ArAgIAAD7nlAECMDnaIsfzG.jpeg",
-      "rank": 55
+      "id": "7564113279418894337",
+      "name": "G.T.A. – Grand Trance Audio (San AndDreams)",
+      "artist": "Tahara (Br)",
+      "durationSec": 15,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oYEADeH7IEKQOOZDSIRG5DMCeMbvgLifAEDFvz",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oop5xjAefFEFlEDIADzRWTCyIEDgFaA0YSAEre.jpeg",
+      "rank": 50
     },
     {
-      "id": "7552183815725877265",
-      "name": "Christmas",
-      "artist": "Axby",
+      "id": "7173742929482909697",
+      "name": "Something to Forget (Lofi)",
+      "artist": "Muspace Lofi",
       "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oU4OIyiG07QeXGgOBQBCM9z3ZpogvB3DBriwfG",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oEAAZOQQQGAjHDO8yfWA6CM9Ief6p1KfMFvmAS.jpeg",
-      "rank": 56
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oAhXvBsBIABt9UCOQx0wCVYtoAf3UOxzxMdo4L",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/17a263a86ac7417aa9cdbce986afa398.jpeg",
+      "rank": 51
     },
     {
-      "id": "7125577970760861697",
-      "name": "相思種籽",
-      "artist": "田希仁",
-      "durationSec": 209,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oI9zDEAsIRQQf8GvMC8a9gFGjfdBFDfBhEEVbv",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/osI8mCUrhEAA1AGrFFeFzBeEEnDA22KfNAf64C.jpeg",
-      "rank": 57
-    },
-    {
-      "id": "7228560515818752002",
-      "name": "What More Can I Say",
-      "artist": "Teddy Swims",
-      "durationSec": 60,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oIITMQB1ZoeUCWnk989vb70foE8DQDBgQ56RBE",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/35f0a826fe364d9fb2f02ffdedb1a9a7.jpeg",
-      "rank": 58
-    },
-    {
-      "id": "7288944607224023042",
-      "name": "Christmas",
-      "artist": "neozilla",
-      "durationSec": 150,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oMDZVuYPGZ5ENjnHBgbue8CQgkQhlJfqB4JlED",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/ocQ1nXgZeFAZGmMwQ8fKAAAAQe3eYJ8PNA5KmJ.jpeg",
-      "rank": 59
-    },
-    {
-      "id": "7405070490777159697",
-      "name": "In the Urban Shadows",
-      "artist": "Shiba Beats",
-      "durationSec": 204,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oQBEQovpMAjYgIio9fsFBuxAvvmCgw8yQaBGiz",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oI7m3ADFIBBEAG41ftCgIaAFRyfGKi0jMVpZQK.jpeg",
-      "rank": 60
+      "id": "7143277065788196866",
+      "name": "Maybe You",
+      "artist": "Muspace Lofi",
+      "durationSec": 21,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ocZD2bEskgFZn7fYUvSDCPBQQBbeQx5JkIG25p",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/44b812c33bef46c0a63fa540b9e930d6.jpeg",
+      "rank": 52
     },
     {
       "id": "7654258596918118416",
@@ -549,79 +477,52 @@
       "durationSec": 152,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/o4gPjzHaAjEYqxOdB3IUqA6olMgUirdQY52li",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oEjAFBfE8gOfqxUQ0IBPZ6CLA9IHFBtADhBWxy.jpeg",
-      "rank": 61
+      "rank": 53
     },
     {
-      "id": "7664150734389266482",
-      "name": "Pearl And Dust",
-      "artist": "Vera Laramie",
-      "durationSec": 43,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/ies-music/373970f7bc1e9a1289682e324096e6ad.wav",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/o4A2iRjNGEBTScYJFDLAEZzxfCejUABEI4Afau.jpeg",
-      "rank": 62
-    },
-    {
-      "id": "7317216126823680001",
-      "name": "天気の良い日は街へ",
-      "artist": "田中芳典",
-      "durationSec": 60,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tiktok-obj/8daf9e92fd4b4d849e044738fdc3099d.mp4",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/ogAAAIAPcNQFARfBhHItCL3azDwGOAcglIeDif.jpeg",
-      "rank": 63
-    },
-    {
-      "id": "7699791569872242740",
-      "name": "A Somehow, It's Always",
-      "artist": "RODNEY JOHNATHAN SMITH",
-      "durationSec": 46,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oEA3Ii7oYtYigJBAnUcabR2QchksTZkgBMiP2",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oUs6J1ADfBA6AQBoW9jbPQEw6isGZbNAJoiEAv.jpeg",
-      "rank": 64
-    },
-    {
-      "id": "7023375770634422273",
-      "name": "Presentation",
-      "artist": "FlyFlyMusic",
-      "durationSec": 156,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oYftAPGgkYMJL4U0MgeCzrVLpHFGnzGeEIDEAQ",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oMAmGIA6IpgA1s18IFWA1ALAeLae1GeaNcKPfD.jpeg",
-      "rank": 65
-    },
-    {
-      "id": "6817443890623154178",
-      "name": "Christmas standard song",
-      "artist": "3KTrack",
-      "durationSec": 96,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2774/c594451045fd4dc5902c55d15d349f47",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/06253f7e3356473ea173d153b87e9066.jpeg",
-      "rank": 66
-    },
-    {
-      "id": "7686151089847502865",
-      "name": "Spectacular Moment",
-      "artist": "life motivation",
+      "id": "7552183815725877265",
+      "name": "Christmas",
+      "artist": "Axby",
       "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oMBq1oKfMAEVCIiIYvssBI9AUiRFVwD7QSBBi1",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/owjVBfysWiRoEdsRRA1wiAsqEEsVBAOjCAnAkI.jpeg",
-      "rank": 67
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oU4OIyiG07QeXGgOBQBCM9z3ZpogvB3DBriwfG",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oEAAZOQQQGAjHDO8yfWA6CM9Ief6p1KfMFvmAS.jpeg",
+      "rank": 54
     },
     {
-      "id": "7168570543388493826",
-      "name": "Greatful Memories",
-      "artist": "Muspace Lofi",
-      "durationSec": 139,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oQGlI7pGEzhlhASEJ2VCNfzD2DgmZULTzeeUqQ",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/e8700eb05a3d4150a6d03b11c1611b8d.jpeg",
-      "rank": 68
-    },
-    {
-      "id": "7033745785624496129",
-      "name": "Mari-Mari",
-      "artist": "Benyamin S",
+      "id": "7696187338997581876",
+      "name": "Is It Over Now?",
+      "artist": "Elderbrook",
       "durationSec": 60,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tiktok-obj/ef0f52a9ac6489607bf219b8248419c2.mp4",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/o44MdnLVMAKgAiAJueYQAfAo7BAqDeMfvtxrfV.jpeg",
-      "rank": 69
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tiktok-obj/41344f2e15ba267c853712530b8f09b2.mp4",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/o40LuQgfdEAoyAiqCEA1IbIhfdtGVBBQ4DpZ0F.jpeg",
+      "rank": 55
+    },
+    {
+      "id": "6618871733141113604",
+      "name": "Sunrise",
+      "artist": "BCD Studio",
+      "durationSec": 31,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/iesmusic-sg-local/v1/m/f1690000b90a20375397",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oMITdQbQErefFF4ArAgIAAD7nlAECMDnaIsfzG.jpeg",
+      "rank": 56
+    },
+    {
+      "id": "7609016454654708502",
+      "name": "LET ME BE",
+      "artist": "The Second Voice",
+      "durationSec": 60,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tiktok-obj/music/daa0a72003cd234cdd8a096dcdf7219a.mp3",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/o4fJo12CBABEA6g5z1DrQpIutIAFEAZeAFItF3.jpeg",
+      "rank": 57
+    },
+    {
+      "id": "7125577970760861697",
+      "name": "相思種籽",
+      "artist": "田希仁",
+      "durationSec": 209,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oI9zDEAsIRQQf8GvMC8a9gFGjfdBFDfBhEEVbv",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/osI8mCUrhEAA1AGrFFeFzBeEEnDA22KfNAf64C.jpeg",
+      "rank": 58
     },
     {
       "id": "7646827534907328529",
@@ -630,16 +531,52 @@
       "durationSec": 60,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tiktok-obj/meta_music_platform/443f9ea6136269914ca2c67b4321ad0c",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oIW6ZVuiqINAtAA1uBHFGA3EI6DAgrCY6gfaf5.jpeg",
-      "rank": 70
+      "rank": 59
     },
     {
-      "id": "6909711627545741314",
-      "name": "忘不了的情意",
-      "artist": "黄凤凤",
-      "durationSec": 183,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/45d544cac9414f749eb2907431fe5a51",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/7cab3404f19e43fb9da8b6b38231216f.jpeg",
-      "rank": 71
+      "id": "7288944607224023042",
+      "name": "Christmas",
+      "artist": "neozilla",
+      "durationSec": 150,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oMDZVuYPGZ5ENjnHBgbue8CQgkQhlJfqB4JlED",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/ocQ1nXgZeFAZGmMwQ8fKAAAAQe3eYJ8PNA5KmJ.jpeg",
+      "rank": 60
+    },
+    {
+      "id": "7664150734389266482",
+      "name": "Pearl And Dust",
+      "artist": "Vera Laramie",
+      "durationSec": 43,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/ies-music/373970f7bc1e9a1289682e324096e6ad.wav",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/o4A2iRjNGEBTScYJFDLAEZzxfCejUABEI4Afau.jpeg",
+      "rank": 61
+    },
+    {
+      "id": "7228560515818752002",
+      "name": "What More Can I Say",
+      "artist": "Teddy Swims",
+      "durationSec": 60,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oIITMQB1ZoeUCWnk989vb70foE8DQDBgQ56RBE",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/35f0a826fe364d9fb2f02ffdedb1a9a7.jpeg",
+      "rank": 62
+    },
+    {
+      "id": "7686151089847502865",
+      "name": "Spectacular Moment",
+      "artist": "life motivation",
+      "durationSec": 59,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oMBq1oKfMAEVCIiIYvssBI9AUiRFVwD7QSBBi1",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/owjVBfysWiRoEdsRRA1wiAsqEEsVBAOjCAnAkI.jpeg",
+      "rank": 63
+    },
+    {
+      "id": "7460208415605508112",
+      "name": "336 (H4). Jesus disse o Pai celestial vê",
+      "artist": "Orquestra Sacra",
+      "durationSec": 194,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oY4UCHTLIn3LICiENAEQhEf8ztQkGDgkGeeY9g",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/o0EiLBE3Wi0QAYUmAiAmqYDlBdBC7WAaJkrPA.jpeg",
+      "rank": 64
     },
     {
       "id": "7630118852708255745",
@@ -648,6 +585,69 @@
       "durationSec": 59,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/owbDB4WQGYC6GDsSxeQDHfgIagEnsBDvpQGZpF",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/o4B4CoS4MFDABt6AEpEDrTfPEAhQgEf8BQj4EZ.jpeg",
+      "rank": 65
+    },
+    {
+      "id": "7405070490777159697",
+      "name": "In the Urban Shadows",
+      "artist": "Shiba Beats",
+      "durationSec": 204,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oQBEQovpMAjYgIio9fsFBuxAvvmCgw8yQaBGiz",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oI7m3ADFIBBEAG41ftCgIaAFRyfGKi0jMVpZQK.jpeg",
+      "rank": 66
+    },
+    {
+      "id": "7652356055307143169",
+      "name": "Bone Moon",
+      "artist": "Sonic Grape Salad",
+      "durationSec": 60,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tiktok-obj/meta_music_platform/2296940a5e8235e603eb48516946e94d",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oMyDFBSdgt5AHBOkIAA1EfguDBM7qICc9ANZge.jpeg",
+      "rank": 67
+    },
+    {
+      "id": "7023375770634422273",
+      "name": "Presentation",
+      "artist": "FlyFlyMusic",
+      "durationSec": 156,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oYftAPGgkYMJL4U0MgeCzrVLpHFGnzGeEIDEAQ",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oMAmGIA6IpgA1s18IFWA1ALAeLae1GeaNcKPfD.jpeg",
+      "rank": 68
+    },
+    {
+      "id": "6817443890623154178",
+      "name": "Christmas standard song",
+      "artist": "3KTrack",
+      "durationSec": 96,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2774/c594451045fd4dc5902c55d15d349f47",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/06253f7e3356473ea173d153b87e9066.jpeg",
+      "rank": 69
+    },
+    {
+      "id": "7168570543388493826",
+      "name": "Greatful Memories",
+      "artist": "Muspace Lofi",
+      "durationSec": 139,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oQGlI7pGEzhlhASEJ2VCNfzD2DgmZULTzeeUqQ",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/e8700eb05a3d4150a6d03b11c1611b8d.jpeg",
+      "rank": 70
+    },
+    {
+      "id": "7636211120949004289",
+      "name": "Paper Moon Etudes",
+      "artist": "Skye Starks",
+      "durationSec": 60,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tiktok-obj/meta_music_platform/35d8c0603e9a23efc93f3829cc52b42f",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oAHIyMflInuaax2CYbQGeB2zJVFLAAzAADeTIL.jpeg",
+      "rank": 71
+    },
+    {
+      "id": "6909711627545741314",
+      "name": "忘不了的情意",
+      "artist": "黄凤凤",
+      "durationSec": 183,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/45d544cac9414f749eb2907431fe5a51",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/7cab3404f19e43fb9da8b6b38231216f.jpeg",
       "rank": 72
     },
     {
@@ -660,58 +660,13 @@
       "rank": 73
     },
     {
-      "id": "7652356055307143169",
-      "name": "Bone Moon",
-      "artist": "Sonic Grape Salad",
-      "durationSec": 60,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tiktok-obj/meta_music_platform/2296940a5e8235e603eb48516946e94d",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oMyDFBSdgt5AHBOkIAA1EfguDBM7qICc9ANZge.jpeg",
+      "id": "7161093970616682498",
+      "name": "Take It Slow",
+      "artist": "Muspace Lofi",
+      "durationSec": 121,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oYDUwhFQsX9IxBTNhtds9KAyTcUzBAf9otGA8D",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/2fb13e33af1e45ae867e86b0b56939d4.jpeg",
       "rank": 74
-    },
-    {
-      "id": "7636211120949004289",
-      "name": "Paper Moon Etudes",
-      "artist": "Skye Starks",
-      "durationSec": 60,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tiktok-obj/meta_music_platform/35d8c0603e9a23efc93f3829cc52b42f",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oAHIyMflInuaax2CYbQGeB2zJVFLAAzAADeTIL.jpeg",
-      "rank": 75
-    },
-    {
-      "id": "7181527951689828353",
-      "name": "Strange (Lofi)",
-      "artist": "Muspace Lofi",
-      "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/dd4435bc7d8341259a0167f6f43a5d22",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/fe2a015b0e984eff9042702b858c8511.jpeg",
-      "rank": 76
-    },
-    {
-      "id": "7144133683287427073",
-      "name": "Unrestrained Life",
-      "artist": "Muspace Lofi",
-      "durationSec": 133,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/78f97369ea704510b86da2fdaa88207d",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/3355ce6e966c437fb0bb5268405fea04.jpeg",
-      "rank": 77
-    },
-    {
-      "id": "7190794683415562242",
-      "name": "Take a Deep Breath (Lofi)",
-      "artist": "Muspace Lofi",
-      "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ooon4AH4HeDf7JJVCj4HA9PqGlEzMcPRhB2fgZ",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/617aae8136ef4332933e965b10de94cd.jpeg",
-      "rank": 78
-    },
-    {
-      "id": "7145468309972977665",
-      "name": "Illusory",
-      "artist": "Muspace Lofi",
-      "durationSec": 42,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/owEg0WNCCZqDxNQkZeWBBViBRDYCQgeWobCabn",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/0dac79693d1d4f5682c4c3ddc02bbed4.jpeg",
-      "rank": 79
     },
     {
       "id": "7686893507734489089",
@@ -720,43 +675,25 @@
       "durationSec": 59,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oI0qSgDuqVBeqQraB6FEgSDNDrCZZBqYQVfpQV",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/o8EtEADAzVeWFAGVqLCkeeImhoGahIAAg8qRCi.jpeg",
-      "rank": 80
+      "rank": 75
     },
     {
-      "id": "7145469441843660801",
-      "name": "Here with Me",
-      "artist": "Muspace Lofi",
-      "durationSec": 109,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/36ecc17f436f43d791ada530c197c125",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/8b240601cc954c84ba3835194a87e83b.jpeg",
-      "rank": 81
-    },
-    {
-      "id": "7161816019940411394",
-      "name": "Back in Time",
-      "artist": "Muspace",
+      "id": "7443120883533842449",
+      "name": "Santa’s Holiday Cheer",
+      "artist": "PeriTune",
       "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oAejBjUBhxWfBB3Cgg1IYTl0Z6bGzBQCDNXUzQ",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/4ad4470d38a341aab3fa9772d44108cf.jpeg",
-      "rank": 82
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/o0bvQGLerFg3DfMWDgGEY2llzGOAjCCGDoI7eR",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/ocEBiANxJW7AuBT5EAAaiflQoKvjzEBQmAsswW.jpeg",
+      "rank": 76
     },
     {
-      "id": "7161093970616682498",
-      "name": "Take It Slow",
-      "artist": "Muspace Lofi",
-      "durationSec": 121,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oYDUwhFQsX9IxBTNhtds9KAyTcUzBAf9otGA8D",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/2fb13e33af1e45ae867e86b0b56939d4.jpeg",
-      "rank": 83
-    },
-    {
-      "id": "7173727490270201858",
-      "name": "Lemon Aroma (Lofi)",
+      "id": "7181527951689828353",
+      "name": "Strange (Lofi)",
       "artist": "Muspace Lofi",
       "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/o0CnBDbjQDygDZdo2SObBeLjen6YliQQzoy69g",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/5d5065979f1042968c3ce8b256f2be84.jpeg",
-      "rank": 84
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/dd4435bc7d8341259a0167f6f43a5d22",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/fe2a015b0e984eff9042702b858c8511.jpeg",
+      "rank": 77
     },
     {
       "id": "7179672500979107842",
@@ -765,70 +702,43 @@
       "durationSec": 59,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oMmjizZh03srQUlIXAfxBTCzwioIBAqMta0B0G",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/354d0d3c1dac4f35a1fe07e0c57acd65.jpeg",
-      "rank": 85
+      "rank": 78
     },
     {
-      "id": "7164823647227250690",
-      "name": "Wishes All Come True",
-      "artist": "Muspace",
-      "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/o4gDtDoGjBnZF4PZCnB97nebegtQQobZqD7Fd8",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/e65bac60416e48d9b46ba0e7ae6527d7.jpeg",
-      "rank": 86
+      "id": "7699791569872242740",
+      "name": "A Somehow, It's Always",
+      "artist": "RODNEY JOHNATHAN SMITH",
+      "durationSec": 46,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oEA3Ii7oYtYigJBAnUcabR2QchksTZkgBMiP2",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oUs6J1ADfBA6AQBoW9jbPQEw6isGZbNAJoiEAv.jpeg",
+      "rank": 79
     },
     {
-      "id": "7161816004778002433",
-      "name": "Caught in the Middle",
-      "artist": "Muspace",
-      "durationSec": 77,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oIWDrNejBgDZz6CUQGChCuBQ3BYfIpCbjw6lY5",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/4ad4470d38a341aab3fa9772d44108cf.jpeg",
-      "rank": 87
+      "id": "7597520524672337936",
+      "name": "666 or 999",
+      "artist": "Ordem do Altar",
+      "durationSec": 30,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/owmgQF02C8BD98QpZtsBB6zCHEYUQdFveV1bfD",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oMe0A3VAiqaijBgBNwyEu7wAsBn6BAAyWPiEAo.jpeg",
+      "rank": 80
     },
     {
-      "id": "7161093964571871234",
-      "name": "Melt It",
+      "id": "7145468309972977665",
+      "name": "Illusory",
       "artist": "Muspace Lofi",
-      "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/osQGYoEZwQa6DlnBDjUgFvnLeubgCBfD7ouCn0",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/2fb13e33af1e45ae867e86b0b56939d4.jpeg",
-      "rank": 88
+      "durationSec": 42,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/owEg0WNCCZqDxNQkZeWBBViBRDYCQgeWobCabn",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/0dac79693d1d4f5682c4c3ddc02bbed4.jpeg",
+      "rank": 81
     },
     {
-      "id": "7179672513411041282",
-      "name": "Forget the Moon (Lofi)",
+      "id": "7220826376924252162",
+      "name": "Busy Line (Lofi)",
       "artist": "Muspace Lofi",
-      "durationSec": 59,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ow8zIQ2zfzCQT3BI00fGBZjQCD0g1BtoUrNDjh",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/354d0d3c1dac4f35a1fe07e0c57acd65.jpeg",
-      "rank": 89
-    },
-    {
-      "id": "7144148165116037121",
-      "name": "Love Is All Around",
-      "artist": "Muspace Lofi",
-      "durationSec": 97,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/0e97fb9b97774520a56e27e7a4f854b3",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/9c36dd3358bf44cc8d8f76897d67e0ba.jpeg",
-      "rank": 90
-    },
-    {
-      "id": "7142901090374125570",
-      "name": "Midnight",
-      "artist": "Muspace Lofi",
-      "durationSec": 114,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/18a848ad277d4ee19e43d74b903f2a37",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/769f33fa2cf34d0cb86d8e14b3166c43.jpeg",
-      "rank": 91
-    },
-    {
-      "id": "7145458025724971009",
-      "name": "Morning Star",
-      "artist": "Muspace Lofi",
-      "durationSec": 20,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/osnFsZbWUkyEkemDd0YBCYQqDbYBRQGgZU5fqr",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/c261bd0995ec4069b248d2ada831d9a8.jpeg",
-      "rank": 92
+      "durationSec": 127,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oI1PwGzQ6MyDfc6LRoNAsiLvZBU6hsBIBhAKDI",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/624eceaba50641ccb1f22de00d900e73.jpeg",
+      "rank": 82
     },
     {
       "id": "7114694730923673601",
@@ -837,16 +747,34 @@
       "durationSec": 145,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ocwbszEpj4UiBaHIABMcp0VPflGwHiIBQMoAbb",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/owAGQEwEDOct2BamgEf3CAAATFNGAnBtnezZab.jpeg",
-      "rank": 93
+      "rank": 83
     },
     {
-      "id": "7168570536979597313",
-      "name": "Snowman",
+      "id": "7194130827607803905",
+      "name": "Crashing into Me (Lofi)",
       "artist": "Muspace Lofi",
-      "durationSec": 101,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oAGQJsDoQDAGgiebWteg3eTDEksp8GEmnC9zgG",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/e8700eb05a3d4150a6d03b11c1611b8d.jpeg",
-      "rank": 94
+      "durationSec": 121,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ocDUwhIQsQBIxBqtWt96z1W2PlbzBAfmovoATq",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/e8767a6607cb416c96b692fec23e5abb.jpeg",
+      "rank": 84
+    },
+    {
+      "id": "7142901090248296449",
+      "name": "Ouverture",
+      "artist": "Muspace Lofi",
+      "durationSec": 115,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/cfdd383b31ca4bb8b4a03ed601ecbf6d",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/efe36c55a0554d93bf10df56bff633e4.jpeg",
+      "rank": 85
+    },
+    {
+      "id": "7138375755058120706",
+      "name": "Gin Fizz",
+      "artist": "Muspace Lofi",
+      "durationSec": 118,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ef9958b00221415893fd0876a8aad7db",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/a5d7b52cc409431b8aea2d12c4e7ddff.jpeg",
+      "rank": 86
     },
     {
       "id": "7114694722626521089",
@@ -855,16 +783,52 @@
       "durationSec": 145,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oAatODMuYQGwArEBIg4GCReb1gLwzNfITEjwec",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/owAGQEwEDOct2BamgEf3CAAATFNGAnBtnezZab.jpeg",
-      "rank": 95
+      "rank": 87
     },
     {
-      "id": "7221171623511164929",
-      "name": "Sunset Show (Lofi)",
+      "id": "7179672514153416705",
+      "name": "My Sweetheart (Lofi)",
       "artist": "Muspace Lofi",
-      "durationSec": 127,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/ooI62y1B4A2DrwskLQMBofhAAwzCdGQPyNuOCo",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/144f18127fb94440a9b63f0299118868.jpeg",
-      "rank": 96
+      "durationSec": 128,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/o4IBjfxzaADyArz2UN4a7oQwhVT370G70iZBsP",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/354d0d3c1dac4f35a1fe07e0c57acd65.jpeg",
+      "rank": 88
+    },
+    {
+      "id": "7145469441843660801",
+      "name": "Here with Me",
+      "artist": "Muspace Lofi",
+      "durationSec": 109,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/36ecc17f436f43d791ada530c197c125",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/8b240601cc954c84ba3835194a87e83b.jpeg",
+      "rank": 89
+    },
+    {
+      "id": "7142828945174431745",
+      "name": "The Little Sun",
+      "artist": "Muspace Lofi",
+      "durationSec": 22,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oct4N0P1YyNwIwhRGZAf9BCzA3FNNMsrxCoBLA",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/b95109c1702d40c582584674964941d9.jpeg",
+      "rank": 90
+    },
+    {
+      "id": "7169996008166787073",
+      "name": "Again and Again",
+      "artist": "Muspace Lofi",
+      "durationSec": 113,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/okDzQToAyWNpeXnYCAbm8jEggfQe9GgRDdAH7G",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/a3f3826b171545e49445abdfb65144ef.jpeg",
+      "rank": 91
+    },
+    {
+      "id": "7190053823832918018",
+      "name": "Keep It On (Lofi)",
+      "artist": "Muspace Lofi",
+      "durationSec": 120,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oMqIekgUDXnCyQ9eDNB9TjMIcDKBZDQtIShFbE",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/a196c89a9ac647ea908454b1cb82af89.jpeg",
+      "rank": 92
     },
     {
       "id": "7173718204450080769",
@@ -873,33 +837,69 @@
       "durationSec": 153,
       "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oMtOAkgUhezCjQTfiIBBSjIFOEdBZDQuIiYwth",
       "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/b17664ecb78240aa9f5756b8925154e8.jpeg",
+      "rank": 93
+    },
+    {
+      "id": "6817472741495539713",
+      "name": "Refreshing and transparent acoustic music",
+      "artist": "Yusuke Shimizu",
+      "durationSec": 139,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2774/7d366a5e6e1b44c2bd0386cdbae1bf01",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d.jpeg",
+      "rank": 94
+    },
+    {
+      "id": "7221171551507630081",
+      "name": "Through the Fog (Lofi)",
+      "artist": "Muspace Lofi",
+      "durationSec": 114,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oc6AgAyM2khzcAQwwSoC2NhOfBBsAQGLtw1yDI",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/144f18127fb94440a9b63f0299118868.jpeg",
+      "rank": 95
+    },
+    {
+      "id": "7136208604717123585",
+      "name": "Kelly",
+      "artist": "Muspace Lofi",
+      "durationSec": 151,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/252b34dfb17546cc8102ca65ca85effd",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/eb002a1a0e3645c68ecfe1d6343de2c6.jpeg",
+      "rank": 96
+    },
+    {
+      "id": "7185249579003840514",
+      "name": "Heartbeats (Lofi)",
+      "artist": "Muspace Lofi",
+      "durationSec": 172,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/4196127d71e249a8accfed67ffed2215",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/1dd2c93eac434152a70e5eeac57654c4.jpeg",
       "rank": 97
     },
     {
-      "id": "7145514696961968130",
-      "name": "No Feeling",
+      "id": "7145468306848221185",
+      "name": "No One Heard",
       "artist": "Muspace Lofi",
-      "durationSec": 102,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/db0560b52105429ba7cca92eda88c332",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/e66e75fd70b143af8126ac89b665c5b6.jpeg",
+      "durationSec": 113,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/2507e959baa84a5b8f8b2a84f815a254",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/0dac79693d1d4f5682c4c3ddc02bbed4.jpeg",
       "rank": 98
     },
     {
-      "id": "7145458018535098369",
-      "name": "My Way",
-      "artist": "Muspace Lofi",
-      "durationSec": 114,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/3255143984d24f9b9b01f721f95d3247",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/bfe3dbb6169e4adbb14f9da799a58b64.jpeg",
+      "id": "7170026931461572609",
+      "name": "Truly",
+      "artist": "Muspace",
+      "durationSec": 59,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/oUkCzUvDoqZcgoaQrB8jCFEngQQqDBAfbQgDeb",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/aa5923c3d2824ac9ac8642662a5400d2.jpeg",
       "rank": 99
     },
     {
-      "id": "7031666552407590913",
-      "name": "Happy Light Jazz - Cafe3(1133560)",
-      "artist": "Kobat",
-      "durationSec": 127,
-      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2774/oQBoCXedCe9Bvt1QIjDnOFbxU9YYgxDbBQ3PMZ",
-      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d.jpeg",
+      "id": "7145458018522499073",
+      "name": "Go Quietly",
+      "artist": "Muspace Lofi",
+      "durationSec": 107,
+      "previewUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2102/3738fc95cb404226982302f0fbad769b",
+      "thumbnailUrl": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/ce534bab5fcc4ac183037cdb247d8a63.jpeg",
       "rank": 100
     }
   ]
