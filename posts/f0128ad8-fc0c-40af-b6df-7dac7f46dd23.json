@@ -50,5 +50,23 @@
     }
   },
   "manual": [],
-  "error": "Instagram : 400 — Invalid user id (si le refus vient d'un collaborateur, vérifie ou retire @theo.parillaud, @entrepreneuriat.quartiers, @2030)"
+  "error": "Instagram : 400 — Invalid user id (si le refus vient d'un collaborateur, vérifie ou retire @theo.parillaud, @entrepreneuriat.quartiers, @2030)",
+  "collabCheck": {
+    "key": "theo.parillaud entrepreneuriat.quartiers 2030",
+    "at": "2026-12-23T12:48:46.466Z",
+    "items": [
+      {
+        "name": "theo.parillaud",
+        "ok": true
+      },
+      {
+        "name": "entrepreneuriat.quartiers",
+        "ok": false
+      },
+      {
+        "name": "2030",
+        "ok": false
+      }
+    ]
+  }
 }
