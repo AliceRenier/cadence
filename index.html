@@ -386,7 +386,7 @@ textarea:focus,.inp:focus{outline:none;border-color:var(--accent);box-shadow:0 0
 /* fil d'actualité : Instagram, Facebook, LinkedIn, YouTube, X */
 .pv-card{background:var(--panel);border:1px solid var(--hairline);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-card)}
 .pv-head{display:flex;align-items:center;gap:9px;padding:10px 11px}
-.pv-head > b{font-size:13px;font-weight:640}
+.pv-head > b,.pv-head > span > b{font-size:13px;font-weight:640}
 .pv-who2{display:flex;flex-direction:column;min-width:0;line-height:1.3}
 .pv-who2 b{font-size:13px;font-weight:640}
 .pv-who2 small{font-size:11px;color:var(--fg-3);display:flex;align-items:center;gap:3px}
@@ -760,12 +760,12 @@ img.av{object-fit:cover;padding:0}
   </form>
 </div>
 
-<script src="rules.js?v=15"></script>
+<script src="rules.js?v=16"></script>
 <script>
 "use strict";
 
 /* La page et rules.js doivent aller ensemble (voir l'en-tête de rules.js). */
-const RULES_VERSION = 15;
+const RULES_VERSION = 16;
 const rulesOk = window.CadenceRules?.VERSION === RULES_VERSION;
 
 /* ===================== modèle ===================== */
@@ -1457,7 +1457,8 @@ function openPost(id){
                    day:dayOf(p.at)||todayKey(), time:timeOf(p.at)||"09:00",
                    status:p.status||"draft", example:!!p.example, title:p.title||"", hashtags:p.hashtags||"",
                    visuals:visualsFrom(p.media), pdf:pdfFrom(p.media), toDelete:[],
-                   tiktok:{...(p.tiktok || {})}, mentions:(p.mentions || []).map(m => ({...m}))};
+                   tiktok:{...(p.tiktok || {})}, mentions:(p.mentions || []).map(m => ({...m})),
+                   collabs:(p.collaborators || []).map(n => "@" + n).join(" ")};
   state.previewOn = state.editing.platforms[0] || "instagram";
   state.slide = 0;
   state.confirmDel = false;
@@ -1467,7 +1468,7 @@ function openPost(id){
 function openNew(day){
   state.editing = {id:uid(), isNew:true, text:"", platforms:["instagram"],
                    day:day||todayKey(), time:"09:00", status:"scheduled", example:false, title:"", hashtags:"",
-                   visuals:[], pdf:null, toDelete:[], tiktok:{}, mentions:[]};
+                   visuals:[], pdf:null, toDelete:[], tiktok:{}, mentions:[], collabs:""};
   state.previewOn = "instagram";
   state.slide = 0;
   state.confirmDel = false;
@@ -1553,7 +1554,7 @@ function postIssues(e){
     ...(e.pdf ? [{type: "document", path: e.pdf.path || e.pdf.name, ...e.pdf.meta}] : []),
   ];
   const issues = CadenceRules.check({title: e.title, text: e.text, hashtags: e.hashtags,
-    platforms: e.platforms, media, tiktok: e.tiktok, mentions: e.mentions});
+    platforms: e.platforms, media, tiktok: e.tiktok, mentions: e.mentions, collaborators: e.collabs});
   // Sans GitHub, on ne peut pas joindre de visuel : son absence n'est alors qu'un avertissement.
   return Store.mode === "github" ? issues
     : issues.map(i => i.code === "needs" ? {...i, level: "warn"} : i);
@@ -1758,6 +1759,23 @@ function mentionStatusHTML(e, m){
   return Store.mode === "github" ? `<p class="mention-wait">Vérifié par LinkedIn au prochain passage du robot, dans les 15 minutes après l'enregistrement.</p>` : "";
 }
 
+/** Comptes invités en collaboration : le même post s'affiche chez eux une fois l'invitation acceptée. */
+function collabsFieldHTML(e){
+  if (!e.platforms.includes("instagram")) return "";
+  return `<div class="field">
+      <label for="f-collabs">Collaborateurs Instagram <span class="opt">facultatif</span></label>
+      <input class="inp" id="f-collabs" value="${esc(e.collabs)}" placeholder="@theo @invite" spellcheck="false" autocapitalize="off" autocomplete="off">
+      <p class="hint">3 comptes au plus, ou le lien de leur profil. Chacun reçoit une invitation : le post apparaît sur son profil dès qu’il l’accepte. Préviens-les, car la notification n’arrive pas toujours.</p>
+    </div>`;
+}
+
+/** L'en-tête d'un post Instagram : « risktakeur et theo », comme Instagram l'affiche pour une collaboration. */
+function igAuthors(e){
+  const names = CadenceRules.parseCollaborators(e.collabs), me = `<b>${esc(Profile.handle)}</b>`;
+  if (!names.length) return me;
+  return `<span>${me} et <b>${names.length === 1 ? esc(names[0]) : `${names.length} autres personnes`}</b></span>`;
+}
+
 function mentionsFieldHTML(e){
   if (!e.platforms.includes("linkedin")) return "";
   const rows = e.mentions.map((m, i) => `<div class="mention-row">
@@ -1851,6 +1869,8 @@ function renderSheetUnsafe(){
         </div>
 
         ${mentionsFieldHTML(e)}
+
+        ${collabsFieldHTML(e)}
 
         <div class="field">
           <span class="lbl">Réseaux</span>
@@ -2033,7 +2053,7 @@ const PREVIEW = {
       media: mediaEl(video),
       top: "<b>Reels</b>",
       rail: [["heart", "J'aime"], ["comment", "0"], ["send", "0"], ["more"]],
-      bottom: `<p class="pv-who">${avatar("instagram")}<b>${esc(Profile.handle)}</b><span class="pv-follow">Suivre</span></p>
+      bottom: `<p class="pv-who">${avatar("instagram")}${igAuthors(e)}<span class="pv-follow">Suivre</span></p>
         <p class="pv-cap">${liveHTML(c, "text", "48,1")}</p>
         <p class="pv-music">${ico("music")}<span>${esc(Profile.handle)} · Son original</span></p>`,
     });
@@ -2041,7 +2061,7 @@ const PREVIEW = {
     // Instagram recadre tout le carrousel aux proportions de la première image, entre 4:5 et 1,91:1.
     const r = within(ratioOf(imgs[0]) ?? 1, 0.8, 1.91);
     return `<div class="pv pv-card">
-      <div class="pv-head">${avatar("instagram")}<b>${esc(Profile.handle)}</b>${ico("more", "end")}</div>
+      <div class="pv-head">${avatar("instagram")}${igAuthors(e)}${ico("more", "end")}</div>
       <div class="pv-media" style="aspect-ratio:${r}">${imgs.length ? mediaEl(imgs[i]) : placeholder("Ton visuel")}${slideNav(imgs.length, i)}</div>
       <div class="pv-actions">${ico("heart")}${ico("comment")}${ico("send")}${dots(imgs.length, i)}${ico("save", "end")}</div>
       <p class="pv-txt"><b>${esc(Profile.handle)}</b> ${liveHTML(c, "text", "90,2")}</p>
@@ -2183,6 +2203,7 @@ async function saveSheet(){
     for (const m of e.toDelete) await GH.removeMedia(m, "Cadence : visuel retiré").catch(() => {});
     const body = {...prev, title:e.title.trim(), text:e.text.trim(),
                   hashtags:CadenceRules.parseTags(e.hashtags).join(" "), platforms:e.platforms, at:joinAt(e.day, e.time),
+                  collaborators: CadenceRules.parseCollaborators(e.collabs),
                   mentions: e.mentions.map(m => ({name: (m.name || "").trim(), url: (m.url || "").trim()})).filter(m => m.name || m.url),
                   tiktok: e.platforms.includes("tiktok") ? tiktokFor(e) : prev.tiktok,
                   timezone: prev.timezone || TZ, status:e.status, media, updatedAt:new Date().toISOString()};
@@ -2437,6 +2458,12 @@ document.addEventListener("input", ev => {
     e.mentions[Number(ev.target.dataset.mi)][ev.target.dataset.mf] = ev.target.value;
     document.getElementById("checks").innerHTML = checksHTML(e);
     refreshLive(composedFor(e, state.previewOn));
+    return;
+  }
+  if (id === "f-collabs"){
+    e.collabs = ev.target.value;
+    document.getElementById("checks").innerHTML = checksHTML(e);
+    if (state.previewOn === "instagram") document.getElementById("prevCard").innerHTML = previewHTML("instagram", e);
     return;
   }
   if (id === "f-text" || id === "f-title" || id === "f-tags"){

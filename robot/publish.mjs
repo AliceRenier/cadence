@@ -27,7 +27,7 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import "../rules.js";   // règles de chaque réseau, partagées avec l'interface
 
-const { check: checkRules, compose, tiktokMode, linkedinUrl } = globalThis.CadenceRules;
+const { check: checkRules, compose, tiktokMode, linkedinUrl, parseCollaborators } = globalThis.CadenceRules;
 
 const env = process.env;
 const DRY_RUN = env.DRY_RUN === "1";
@@ -368,8 +368,14 @@ const NETWORKS = {
         }
         params = {media_type: "CAROUSEL", children: children.join(","), caption};
       }
+      // Collaboration : Instagram invite ces comptes, et le post s'affiche chez eux une fois l'invitation acceptée.
+      const invited = parseCollaborators(post.collaborators);
+      if (invited.length) params.collaborators = JSON.stringify(invited);
       const {body: container} = await call(`${GRAPH}/${ig}/media`,
-        {method: "POST", body: form({...params, access_token})});
+        {method: "POST", body: form({...params, access_token})}).catch(e => {
+          if (!invited.length) throw e;
+          throw new Error(`${e.message} (si le refus vient d'un collaborateur, vérifie ou retire ${invited.map(n => "@" + n).join(", ")})`);
+        });
       await waitInstagram(container.id, access_token);
       const {body} = await call(`${GRAPH}/${ig}/media_publish`,
         {method: "POST", body: form({creation_id: container.id, access_token})});
@@ -633,7 +639,9 @@ async function publishDue() {
       post.status = "published";
       post.publishedAt = new Date().toISOString();
       delete post.error;
+      const invited = post.results.instagram?.ok ? parseCollaborators(post.collaborators) : [];
       const notes = [post.manual.length && "X reste à poster à la main",
+                     invited.length && `Instagram : ${invited.map(n => "@" + n).join(", ")} doi${invited.length > 1 ? "vent" : "t"} accepter l'invitation`,
                      post.untagged?.length && `LinkedIn : ${post.untagged.join(", ")} écrit${post.untagged.length > 1 ? "s" : ""} sans identification (lien introuvable)`,
                      post.results.tiktok?.draft && "TikTok attend dans ton app, en brouillon"].filter(Boolean);
       report.push(`- ✅ « ${label} » → ${auto.map(n => NAMES[n]).join(", ")}${notes.length ? ` (${notes.join(" ; ")})` : ""}`);

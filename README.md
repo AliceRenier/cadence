@@ -142,6 +142,7 @@ Programme un post de test dans Cadence pour dans quelques minutes, puis va dans 
   - Les **hashtags** s'ajoutent à la fin du texte, sur une ligne à part. Ils s'écrivent sans espace ni ponctuation ; le # est ajouté s'il manque.
 - **YouTube** : une vidéo verticale de 3 minutes au plus devient un Short. Au-delà de 15 hashtags, YouTube ignore tous les hashtags de la vidéo : Cadence bloque.
 - **LinkedIn** : un même texte publié deux fois est refusé par LinkedIn, même à plusieurs semaines d'écart.
+- **Collaboration Instagram** : écris jusqu'à 3 comptes dans « Collaborateurs Instagram ». Instagram les invite à la publication, et le post s'affiche sur leur profil dès qu'ils acceptent. Préviens-les : la notification n'arrive pas toujours. Si Instagram refuse un compte, le post passe en « Échec » avec la raison, sans être publié sur Instagram.
 - **Identifier sur LinkedIn** : écris le nom dans ton texte, puis ajoute-le dans « Identifier sur LinkedIn » avec le lien de son profil ou de sa page. Tu peux aussi écrire « Nom + lien » directement dans le texte : Cadence propose de le transformer en un clic. Dans les 15 minutes qui suivent l'enregistrement, le robot fait vérifier chaque lien par LinkedIn, et Cadence affiche le nom que LinkedIn montrera (✓) ou le problème (✗). À la publication, le robot envoie les noms officiels vérifiés. Un lien introuvable devient le nom en texte simple : le post part quand même, sans code visible. 10 identifications au plus par post.
 - **Qualité** : Cadence et le robot envoient tes fichiers d'origine, octet pour octet, sans les compresser ni les réencoder. Seuls les réseaux réencodent ensuite, comme pour tout envoi. Pour le meilleur rendu : MP4 en H.264, 1080 × 1920 pour les formats verticaux, 30 ou 60 images par seconde, et la vidéo HDR de l'iPhone désactivée (les réseaux la rendent souvent délavée).
 - **Grosses vidéos (4K)** : jusqu'à 2 Go par fichier. Au-delà de 15 Mo, Cadence envoie la vidéo en morceaux de 10 Mo, sans la compresser (GitHub coupe toute demande trop longue). Garde la page ouverte pendant l'envoi. S'il s'arrête quand même, un nouveau clic sur le bouton d'enregistrement le reprend là où il s'est arrêté. Au passage suivant, le robot recolle les morceaux, tels quels, dans la release GitHub « visuels ». Le post part dès que sa vidéo est recollée.
@@ -157,7 +158,7 @@ Cadence vérifie chaque post avant de le programmer : dans le composeur, chaque 
 
 | Réseau | Texte | Images | Vidéo |
 |---|---|---|---|
-| Instagram | 2 200 caractères, 30 hashtags, 20 mentions | JPEG, 8 Mo, proportions entre 4:5 et 1,91:1, 10 par carrousel | MP4 ou MOV, 3 s à 15 min (Reel) ; au-delà de 300 Mo, copie 1080p faite par le robot |
+| Instagram | 2 200 caractères, 30 hashtags, 20 mentions, 3 collaborateurs | JPEG, 8 Mo, proportions entre 4:5 et 1,91:1, 10 par carrousel | MP4 ou MOV, 3 s à 15 min (Reel) ; au-delà de 300 Mo, copie 1080p faite par le robot |
 | Facebook | 63 206 caractères | JPEG ou PNG, 10 Mo | MP4 ou MOV, 20 min |
 | TikTok | 2 200 caractères (4 000 pour un carrousel photo), 5 hashtags, titre de 90 caractères obligatoire pour un carrousel | JPEG, PNG ou WebP, 20 Mo, 35 par carrousel | MP4, MOV ou WebM, 3 s à 10 min, verticale conseillée |
 | YouTube | titre 100 caractères, description 5 000, 15 hashtags | — | obligatoire, 15 min au plus sans vérification de la chaîne |

@@ -25,7 +25,7 @@
 
   const RULES = {
     instagram: {
-      name: "Instagram", text: 2200, hashtags: 30, mentions: 20, needs: "visual",
+      name: "Instagram", text: 2200, hashtags: 30, mentions: 20, collaborators: 3, needs: "visual",
       image: {mimes: [JPEG], maxBytes: 8 * MB, ratio: [0.8, 1.91], ratioLabel: "4:5 et 1,91:1", max: 10},
       // Au-delà de 300 Mo ou de 1920 px de large (4K), le robot envoie à Instagram une copie 1080p (copyAbove) :
       // Instagram refuse plus large, et réduit de toute façon chaque vidéo en 1080p.
@@ -148,6 +148,17 @@
     try { slug = plain(decodeURI(url).split("/")[4] || "").replace(/[^a-z0-9]/g, ""); } catch (_) { return false; }
     const words = plain(name).split(/[^a-z0-9]+/).filter(w => w.length > 2 && !STOP.has(w));
     return Boolean(slug && words.length && !words.some(w => slug.includes(w)));
+  }
+
+  /**
+   * Comptes Instagram invités en collaboration : « @theo, https://www.instagram.com/paul/?hl=fr » → ["theo", "paul"].
+   * Accepte le texte du composeur ou la liste enregistrée dans le post.
+   */
+  function parseCollaborators(value) {
+    const names = (Array.isArray(value) ? value : String(value || "").split(/[\s,;]+/))
+      .map(v => String(v).trim().replace(/^(https?:\/\/)?(www\.)?instagram\.com\//i, "").split(/[/?#]/)[0].replace(/^@+/, "").toLowerCase())
+      .filter(Boolean);
+    return [...new Set(names)];
   }
 
   /** La première fois que chaque nom apparaît, il devient une identification ; un @ tapé devant est repris. */
@@ -309,6 +320,17 @@
         if (!video && images.length) add(net, "info", "Publiera le PDF en carrousel, pas les images.");
       }
 
+      // Instagram : les comptes invités en collaboration
+      if (r.collaborators) {
+        const invited = parseCollaborators(post.collaborators);
+        if (invited.length > r.collaborators)
+          add(net, "error", `${invited.length} collaborateurs : le maximum est ${r.collaborators}.`);
+        for (const name of invited) {
+          if (!/^[a-z0-9._]{1,30}$/.test(name))
+            add(net, "error", `« @${name} » n'est pas un identifiant Instagram : lettres sans accent, chiffres, point et _ seulement.`);
+        }
+      }
+
       // LinkedIn : les identifications
       if (net === "linkedin") {
         const list = (post.mentions || []).filter(m => String(m.name || "").trim() || String(m.url || "").trim());
@@ -367,8 +389,8 @@
     return issues;
   }
 
-  const VERSION = 15;
-  const api = {VERSION, RULES, check, compose, parseTags, mimeOf, tiktokMode, inlineMentions, linkLooksWrong,
+  const VERSION = 16;
+  const api = {VERSION, RULES, check, compose, parseTags, mimeOf, tiktokMode, parseCollaborators, inlineMentions, linkLooksWrong,
                linkedinUrl: cleanLinkedin};
   root.CadenceRules = api;
   if (typeof module === "object" && module.exports) module.exports = api;
