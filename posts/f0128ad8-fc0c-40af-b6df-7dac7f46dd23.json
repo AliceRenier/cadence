@@ -14,7 +14,7 @@
   ],
   "mentions": [],
   "timezone": "Europe/Paris",
-  "status": "scheduled",
+  "status": "failed",
   "media": [
     {
       "path": "media/f0128ad8-fc0c-40af-b6df-7dac7f46dd23/my01y29f-RISKTAKEUR_IT7_samuel-goldstein_final.mp4",
@@ -29,7 +29,11 @@
       "size": 1165889816,
       "width": 1080,
       "height": 1920,
-      "duration": 185.4
+      "duration": 185.4,
+      "copy1080": {
+        "id": 928004544,
+        "url": "https://github.com/AliceRenier/cadence/releases/download/visuels/f0128ad8-fc0c-40af-b6df-7dac7f46dd23-my01y29f-RISKTAKEUR_IT7_samuel-goldstein_final.mp4-1080p.mp4"
+      }
     }
   ],
   "updatedAt": "2026-12-23T12:12:28.311Z",
@@ -37,12 +41,14 @@
     "instagram": {
       "ok": false,
       "error": "400 — Invalid user id (si le refus vient d'un collaborateur, vérifie ou retire @theo.parillaud, @entrepreneuriat.quartiers, @2030)",
-      "at": "2026-12-23T11:54:47.615Z"
+      "at": "2026-12-23T12:48:32.415Z"
     },
     "youtube": {
       "ok": true,
       "id": "zdU7qQKUqwk",
       "at": "2026-12-23T11:55:06.050Z"
     }
-  }
+  },
+  "manual": [],
+  "error": "Instagram : 400 — Invalid user id (si le refus vient d'un collaborateur, vérifie ou retire @theo.parillaud, @entrepreneuriat.quartiers, @2030)"
 }
