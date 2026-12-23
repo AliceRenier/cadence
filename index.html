@@ -999,7 +999,8 @@ const GH = {
    * vidéo pas encore recollée, ou fichier recollé par le robot dans la release « visuels ».
    */
   async removeMedia(m, message){
-    if (m.asset?.id) await this.api(`/releases/assets/${m.asset.id}`, {method: "DELETE"}).catch(e => { if (e.status !== 404) throw e; });
+    for (const a of [m.asset, m.copy1080]) if (a?.id)
+      await this.api(`/releases/assets/${a.id}`, {method: "DELETE"}).catch(e => { if (e.status !== 404) throw e; });
     for (const part of m.parts || []) await this.remove(part, message, m.ref);
     if (!m.parts && !m.asset) await this.remove(m.path, message, m.ref);
     if (m.poster) await this.remove(m.poster, message, m.ref);
@@ -1044,12 +1045,14 @@ const Store = {
       const remote = await GH.readJson(path).catch(() => null);
       if (remote?.results) body = {...body, results: {...(body.results || {}), ...remote.results}};
       // Une grosse vidéo recollée par le robot entre-temps : ses morceaux n'existent plus, on garde le fichier recollé.
-      const ready = new Map((remote?.media || []).filter(m => m.asset).map(m => [m.path, m]));
+      const ready = new Map((remote?.media || []).filter(m => m.asset || m.copy1080).map(m => [m.path, m]));
       if (ready.size) body = {...body, media: (body.media || []).map(m => {
         const r = ready.get(m.path);
-        if (!r || m.asset) return m;
+        if (!r) return m;
+        const copy = r.copy1080 ? {copy1080: r.copy1080} : {};
+        if (m.asset || !r.asset) return {...m, ...copy};
         const {parts, ...rest} = m;
-        return {...rest, asset: r.asset};
+        return {...rest, asset: r.asset, ...copy};
       })};
       await GH.put(path, b64FromText(JSON.stringify({id, ...body}, null, 2) + "\n"), `Cadence : ${firstWords(body.text)}`);
     }
@@ -1510,7 +1513,7 @@ function visualsFrom(media){
   return (media || []).filter(m => m.type !== "document")
     .map(m => ({path: m.path, ref: m.ref, parts: m.parts, asset: m.asset, type: m.type, name: shortName(m.path), meta: metaFields(m),
                 url: m.asset?.url || (m.parts ? "" : GH.rawUrl(m.path, m.ref)),
-                poster: m.poster, posterUrl: m.poster ? GH.rawUrl(m.poster, m.ref) : ""}));
+                poster: m.poster, posterUrl: m.poster ? GH.rawUrl(m.poster, m.ref) : "", copy1080: m.copy1080}));
 }
 
 function pdfFrom(media){
@@ -1522,7 +1525,7 @@ function pdfFrom(media){
 function dropVisuals(e, keepOut){
   e.visuals = e.visuals.filter((v, idx) => {
     if (!keepOut(v, idx)) return true;
-    if (v.file) URL.revokeObjectURL(v.url); else e.toDelete.push({path: v.path, ref: v.ref, parts: v.parts, asset: v.asset, poster: v.poster});
+    if (v.file) URL.revokeObjectURL(v.url); else e.toDelete.push({path: v.path, ref: v.ref, parts: v.parts, asset: v.asset, poster: v.poster, copy1080: v.copy1080});
     return false;
   });
 }
@@ -1760,12 +1763,26 @@ function mentionStatusHTML(e, m){
 }
 
 /** Comptes invités en collaboration : le même post s'affiche chez eux une fois l'invitation acceptée. */
+function collabStatusHTML(e){
+  const names = CadenceRules.parseCollaborators(e.collabs);
+  if (!names.length) return "";
+  const items = state.posts.get(e.id)?.collabCheck?.items || [];
+  // Le nom compris par Cadence, compte par compte : une espace en trop se voit tout de suite.
+  return `<div class="mention-row">${names.map(name => {
+    const c = items.find(i => i.name === name);
+    return c?.ok ? `<p class="mention-ok">✓ @${esc(name)} : Instagram peut l’inviter.</p>`
+      : c?.ok === false ? `<p class="mention-bad">✗ @${esc(name)} : Instagram ne trouve pas ce compte. Corrige-le ou retire-le, sinon le post ne partira pas.</p>`
+      : `<p class="mention-wait">@${esc(name)} : ${c ? "Instagram n’a pas pu le vérifier." : "vérifié par Instagram quelques minutes après l’enregistrement."}</p>`;
+  }).join("")}</div>`;
+}
+
 function collabsFieldHTML(e){
   if (!e.platforms.includes("instagram")) return "";
   return `<div class="field">
       <label for="f-collabs">Collaborateurs Instagram <span class="opt">facultatif</span></label>
       <input class="inp" id="f-collabs" value="${esc(e.collabs)}" placeholder="@theo @invite" spellcheck="false" autocapitalize="off" autocomplete="off">
-      <p class="hint">3 comptes au plus, ou le lien de leur profil. Chacun reçoit une invitation : le post apparaît sur son profil dès qu’il l’accepte. Préviens-les, car la notification n’arrive pas toujours.</p>
+      <div id="collabStatus">${collabStatusHTML(e)}</div>
+      <p class="hint">3 comptes au plus, séparés par une espace (un identifiant n’en contient jamais), ou le lien de leur profil. Chacun reçoit une invitation : le post apparaît sur son profil dès qu’il l’accepte. Préviens-les, car la notification n’arrive pas toujours.</p>
     </div>`;
 }
 
@@ -2192,7 +2209,7 @@ async function saveSheet(){
     const media = [];
     const progress = (i, n) => toast(`Envoi de la vidéo, sans compression : morceau ${i} sur ${n}… Garde cette page ouverte.`);
     const kept = (m, type) => ({path: m.path, ...(m.ref ? {ref: m.ref} : {}), ...(m.parts ? {parts: m.parts} : {}),
-                                ...(m.poster ? {poster: m.poster} : {}),
+                                ...(m.poster ? {poster: m.poster} : {}), ...(m.copy1080 ? {copy1080: m.copy1080} : {}),
                                 ...(m.asset ? {asset: m.asset} : {}), type, ...metaFields(m.meta)});
     for (const v of e.visuals){
       media.push(v.file ? {...await Store.upload(e.id, v.file, progress), ...metaFields(v.meta)} : kept(v, v.type));
@@ -2218,7 +2235,7 @@ async function saveSheet(){
     if (wake) GH.dispatch("publier.yml").catch(() => {});
     toast(Store.mode !== "github" ? "Enregistré dans l’aperçu seulement : connecte Cadence à GitHub pour qu’il soit publié."
       : (isNew ? (body.status === "scheduled" ? "Post programmé." : "Post enregistré.") : "Modifications enregistrées.")
-        + (wake && (media.some(m => m.parts) || body.mentions.length) ? " Le robot prépare la vidéo et vérifie les identifications : rouvre le post dans 10 minutes." : ""));
+        + (wake && (media.some(m => m.parts) || body.mentions.length || body.collaborators.length) ? " Le robot prépare la vidéo et vérifie les identifications : rouvre le post dans 10 minutes." : ""));
     render();
   }catch(err){
     toast(`GitHub a refusé l’enregistrement : ${err.message}`);
@@ -2462,6 +2479,7 @@ document.addEventListener("input", ev => {
   }
   if (id === "f-collabs"){
     e.collabs = ev.target.value;
+    document.getElementById("collabStatus").innerHTML = collabStatusHTML(e);
     document.getElementById("checks").innerHTML = checksHTML(e);
     if (state.previewOn === "instagram") document.getElementById("prevCard").innerHTML = previewHTML("instagram", e);
     return;

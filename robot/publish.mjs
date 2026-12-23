@@ -248,6 +248,14 @@ async function copy1080(video) {
   m.copy1080 ||= m.igAsset;   // nom d'avant, quand seul Instagram la recevait
   delete m.igAsset;
   if (m.copy1080) return m.copy1080.url;
+  // Déjà faite lors d'un essai précédent : on la reprend au lieu de tout réencoder.
+  const name = assetName(m.path, "-1080p.mp4");
+  const {body: assets} = await call(`${GH_API()}/releases/${(await mediaRelease()).id}/assets?per_page=100`, {headers: ghHeaders()});
+  const made = assets.find(a => a.name === name && a.state === "uploaded");
+  if (made) {
+    m.copy1080 = {id: made.id, url: made.browser_download_url};
+    return m.copy1080.url;
+  }
   await ensureFfmpeg();
   const dir = await mkdtemp(path.join(os.tmpdir(), "cadence-"));
   const src = path.join(dir, "source"), out = path.join(dir, "instagram.mp4");
@@ -269,7 +277,7 @@ async function copy1080(video) {
       }
       const size = (await stat(out)).size;
       if (size <= IG_MAX) {
-        m.copy1080 = await uploadAsset(assetName(m.path, "-1080p.mp4"), await readFile(out), "video/mp4");
+        m.copy1080 = await uploadAsset(name, await readFile(out), "video/mp4");
         return m.copy1080.url;
       }
     }
@@ -353,6 +361,10 @@ const NETWORKS = {
       need("META_IG_USER_ID", "META_PAGE_TOKEN");
       const ig = env.META_IG_USER_ID, access_token = env.META_PAGE_TOKEN;
       const caption = compose(post, "instagram", Boolean(m.video)).text;
+      // Les collaborateurs d'abord : un compte introuvable se voit en une seconde, pas après la copie de la vidéo.
+      const invited = parseCollaborators(post.collaborators);
+      const unknown = (await checkInvites(invited)).filter(i => i.ok === false).map(i => "@" + i.name);
+      if (unknown.length) throw new Error(`Instagram ne trouve pas ${unknown.join(", ")} : corrige ou retire ${unknown.length > 1 ? "ces collaborateurs" : "ce collaborateur"}.`);
       let params;
       if (m.video) params = {media_type: "REELS", caption,
         video_url: needsCopy1080(m.video) ? await copy1080(m.video) : m.video.url};
@@ -369,7 +381,6 @@ const NETWORKS = {
         params = {media_type: "CAROUSEL", children: children.join(","), caption};
       }
       // Collaboration : Instagram invite ces comptes, et le post s'affiche chez eux une fois l'invitation acceptée.
-      const invited = parseCollaborators(post.collaborators);
       if (invited.length) params.collaborators = JSON.stringify(invited);
       const {body: container} = await call(`${GRAPH}/${ig}/media`,
         {method: "POST", body: form({...params, access_token})}).catch(e => {
@@ -456,6 +467,48 @@ const NETWORKS = {
     },
   },
 };
+
+/* ------------------------------------------------------------------ */
+/* Collaborateurs Instagram                                            */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Instagram peut-il inviter ces comptes ? On prépare un post d'essai par compte, jamais publié
+ * (Instagram l'efface au bout de 24 h) : un compte introuvable est refusé tout de suite.
+ *   ok: true accepté, false introuvable, null si Instagram n'a pas pu répondre
+ */
+async function checkInvites(names) {
+  if (!names.length) return [];
+  need("META_IG_USER_ID", "META_PAGE_TOKEN");
+  const items = [];
+  for (const name of names) {
+    try {
+      const res = await fetch(`${GRAPH}/${env.META_IG_USER_ID}/media`, {method: "POST", body: form({
+        image_url: rawUrl("logo/cadence-meta.jpg", "main"), collaborators: JSON.stringify([name]), access_token: env.META_PAGE_TOKEN})});
+      const {error} = await res.json().catch(() => ({}));
+      const missing = error && (error.code === 110 || /invalid user/i.test(error.message || ""));
+      items.push(missing ? {name, ok: false} : res.ok ? {name, ok: true} : {name, ok: null, error: error?.message || `réponse ${res.status}`});
+    } catch (e) { items.push({name, ok: null, error: e.message}); }
+  }
+  return items;
+}
+
+/** Vérifie à l'avance les collaborateurs des posts à venir, pour que Cadence affiche ✓ ou ✗ avant l'heure. */
+async function checkCollaborators() {
+  if (DRY_RUN || !env.META_IG_USER_ID || !env.META_PAGE_TOKEN) return;
+  const files = (await readdir(POSTS_DIR).catch(() => [])).filter(f => f.endsWith(".json")).sort();
+  for (const f of files) {
+    const file = path.join(POSTS_DIR, f);
+    const post = JSON.parse(await readFile(file, "utf8"));
+    const names = parseCollaborators(post.collaborators);
+    if (post.status === "published" || !(post.platforms || []).includes("instagram") || !names.length) continue;
+    if (post.collabCheck?.key === names.join(" ")) continue;
+    const items = await checkInvites(names);
+    post.collabCheck = {key: names.join(" "), at: NOW.toISOString(), items};
+    await writeFile(file, JSON.stringify(post, null, 2) + "\n");
+    console.log(`Collaborateurs de « ${firstLine(post.text, 50)} » : ${items.map(i => `${i.ok ? "✓" : i.ok === false ? "✗" : "?"} @${i.name}`).join(", ")}`);
+  }
+}
 
 /* ------------------------------------------------------------------ */
 /* Identifications LinkedIn                                            */
@@ -904,6 +957,7 @@ async function cleanOrphans() {
 }
 
 async function publishAndClean() {
+  await checkCollaborators().catch(e => console.log(`Vérification des collaborateurs reportée : ${e.message}`));
   await prepareMedia();
   await checkMentions().catch(e => console.log(`Vérification des identifications reportée : ${e.message}`));
   await publishDue();
